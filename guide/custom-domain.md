@@ -25,27 +25,29 @@ Metavinci shows the DNS record to create.
 
 ### 2. Add the record at your DNS provider
 
-Log in to your DNS provider and add the record Metavinci showed. For the example above:
+Log in to your DNS provider and add the record Metavinci showed. It will look like this, for example:
 
 | Type | Host (name) | Value (target) |
 |---|---|---|
 | CNAME | `gallery` | `tunnel.hvym.link` |
 
-Use the exact value Metavinci shows. Most providers want only the first part of the name (`gallery`) in the Host box, and add your domain themselves.
+The value can differ; use exactly what Metavinci shows. Most providers want only the first part of the name (`gallery`) in the Host box, and add your domain themselves.
 
 ### 3. Verify
 
 Back in Metavinci, press **Verify Domain**. The tunnel server looks up your record. If it is there, the name is verified.
 
-A new DNS record can take from a few minutes to a few hours to be visible everywhere. If verification says the record was not found, wait and press **Verify** again. A registered name must be verified within 72 hours, or it has to be registered again.
+A new DNS record can take from a few minutes to a few hours to be visible everywhere. If verification says the record was not found, wait and press **Verify** again. By default a registered name must be verified within 72 hours, or it has to be registered again.
 
 ### 4. Wait for the certificate
 
-Once the name is verified, the tunnel server gets a security certificate for it automatically, so your site opens over HTTPS. There is nothing for you to do. In the menu, the name goes from **pending** to **verified** to **verified, SSL ready**.
+Once the name is verified, Metavinci says "Domain verified! SSL is being provisioned." The tunnel server then gets a security certificate for the name by itself, so your site opens over HTTPS. There is nothing for you to do, and it usually takes a minute or two.
+
+Until the certificate exists, opening the name gives a security error in the browser. **Manage Domains...** has an SSL column that shows when it is ready. If it is still not ready after an hour, something went wrong on the server that Metavinci cannot show you: remove the name and register it again, or ask for help.
 
 ### 5. Tell your node its name
 
-In the node's admin page, under **Settings → Public address**, enter the name. Links the node hands out, such as **Copy link** on the Files screen, then use your domain.
+In the node's admin page, under **Settings → Public address**, enter the name. Links the node hands out, such as **Copy link** on the Files screen, then use your domain. The node also records the name on its own network account and in the description it publishes about itself.
 
 Your site is now at `https://gallery.example.com`.
 
@@ -63,11 +65,14 @@ Your record sends visitors of your name to the tunnel server. The server keeps a
 
 ## Managing names
 
-**Warren → Custom Domains → Manage Domains...** lists every name with its status, and lets you verify a pending one or remove one. Removing a name also retires its certificate. A node can have up to five names.
+**Warren → Custom Domains → Manage Domains...** lists every name with its status, whether its certificate is ready and when it was verified, and lets you verify a pending one or remove one. Removing a name also retires its certificate. By default a node can have up to five names.
 
 ## Things that trip people up
 
-**A bare domain, such as `example.com`.** DNS does not allow a CNAME record on a bare domain. Use a name with something in front, such as `www.example.com` or `shop.example.com`. Some providers offer a record for bare domains that behaves like a CNAME, called ALIAS, ANAME or "CNAME flattening"; where that exists, choose the **TXT Record** verification described below.
+**A bare domain, such as `example.com`.** DNS does not allow a CNAME record on a bare domain. The simplest answer is a name with something in front, such as `www.example.com` or `shop.example.com`. A bare domain can still work in two ways, both verified the ordinary way, with **CNAME (Recommended)** selected:
+
+- Many providers offer a record for bare domains that behaves like a CNAME, called ALIAS, ANAME or "CNAME flattening". Point it at the value Metavinci shows. This is the better choice.
+- A plain A record with the tunnel server's address also verifies. It will stop working if that address ever changes, so use it only if your provider offers nothing else.
 
 **Cloudflare and similar proxies.** If your DNS provider offers to proxy the record (Cloudflare's orange cloud), turn that off for this record so it is "DNS only". With proxying on, the record no longer looks like a CNAME from outside, and verification and the certificate both fail.
 
