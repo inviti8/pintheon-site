@@ -11,7 +11,7 @@ Metavinci is the desktop app you install. It has no main window: it is a tray ic
 | Open the admin page or the homepage | Tools → Pintheon → Interface |
 | Connect the node to the tunnel | Tools → Pintheon → Tunnel |
 | Let AI agents on this computer use the node | Agent Access (MCP) |
-| Link your Heavymeta Collective account | Wallet Management |
+| Link a Heavymeta Collective account, if you have one | Wallet Management |
 
 ## How it runs the node
 
@@ -29,4 +29,4 @@ The node is a server; Metavinci is what looks after it on a desktop. Keeping the
 
 ## Paying
 
-Metavinci takes no payment today, and installing or starting a node needs none. Paying by card inside Metavinci is planned; see [Pricing](/pricing).
+Installing and starting a node needs no payment and no account. The only thing that is paid for is the tunnel after its free trial, from Metavinci's Tunnel menu; see [Pricing](/pricing).

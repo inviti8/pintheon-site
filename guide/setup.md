@@ -4,26 +4,32 @@ The first time the admin page opens, it walks you through setup. It takes a few 
 
 <figure>
 
-![The first setup screen, asking for a launch token and launch key](/img/setup.png)
+![The first setup screen: a short explanation, the terms, and a Continue button](/img/setup.png)
 
 <figcaption>The first screen of setup.</figcaption>
 </figure>
 
-## 1. Launch token and launch key
+Setup needs no account anywhere, costs nothing, and contacts nobody. The node is yours from the first screen.
 
-A node needs a **launch credential** to start: a launch token and a launch key. Today they come from the Heavymeta Collective: its launch page gives you the token and emails you the key. Paste both, accept the terms, and continue.
+## 1. Accept the terms
 
-## 2. Your keystore
+Read the terms, tick the box, and continue.
 
-The node then makes a **keystore file** and asks you for a password to lock it. Download the file and keep it.
+::: details If you have a launch token
+Members of the Heavymeta Collective can start a node on their member account. Open **I have a launch token** on this screen and paste the launch token and the launch key. Everyone else leaves it closed. You can turn the same features on later without one; see [The advanced section](/guide/advanced).
+:::
+
+## 2. Name your node
+
+Give the node a name and a short description. Visitors may see these.
+
+## 3. Your keystore
+
+Choose a password of at least ten characters and press **Download keystore**. The node makes a **keystore file**, locked with that password, and your browser saves it. Tick the box to say you have stored it, and press **Finish setup**.
 
 ::: danger Keep the keystore file and its password
 They are the only way to log in. The node does not store your password and cannot reset it. Without the keystore file, nobody can open the node's protected data, including you. Keep a copy somewhere other than this computer.
 :::
-
-## 3. Name your node
-
-Give the node a name and a short description. Visitors may see these.
 
 ## Logging in afterwards
 

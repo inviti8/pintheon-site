@@ -1,22 +1,31 @@
 # Pricing
 
 ::: warning Not final
-Prices are not set, and paying by card is not available yet. This page describes how paying will work, so you know what to expect.
+Prices are not published yet, and the checkout is not open. This page describes how paying will work, so you know what to expect.
 :::
 
-## What you pay for
+## The node is free
 
-The node runs on your own computer, and the software is open source. What costs something is the part that is not on your computer: starting a node needs a **launch credential**, and visitors reach your node through a **tunnel** that someone has to run.
+Installing Pintheon, setting up a node and using it on your own computer costs nothing and needs no account: files, your homepage, databases, keys for apps and agents, all of it. The software is open source.
 
-## Two ways to pay
+## What costs something
 
-| | Card | Self-funded |
+One thing is not on your computer: the **tunnel** that lets visitors on the internet reach your node. Someone has to run that server.
+
+| | What you get | State |
 |---|---|---|
-| How | An ordinary checkout, in Metavinci | You fund the node's own account on the Stellar network |
-| Who it is for | Anyone | People who want no payment company involved |
-| State | <span class="status soon">Not yet available</span> | <span class="status soon">In progress</span> |
+| **Free trial** | The tunnel for a limited time and amount of traffic, with no checkout and no card | <span class="status soon">In testing</span> |
+| **Node access, yearly** | The tunnel for a year, paid by card through an ordinary checkout in Metavinci | <span class="status soon">Not yet available</span> |
+| **Collective membership** | Members of the Heavymeta Collective can use the tunnel as part of their membership | <span class="status soon">In testing</span> |
 
-Both lead to the same node with the same abilities. The self-funded path is there on purpose: Pintheon should stay usable without any one company's permission, including ours.
+You can start on the trial and decide later. If you never want a public address, you never pay.
+
+## Without a payment company
+
+Pintheon should stay usable without any one company's permission, including ours. Two things make that true:
+
+- The node itself never needs a payment or an account.
+- The optional [network features](/guide/advanced) are paid for from an account the node holds itself on the Stellar network, which you fund directly. No card and no payment company are involved.
 
 ## What is never charged for
 

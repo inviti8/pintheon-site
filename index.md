@@ -44,7 +44,7 @@ features:
 ## Five minutes to a first page
 
 1. [Download Metavinci](/download), the desktop app that installs and runs your node.
-2. [Set up the node](/guide/setup) and save the keystore file it gives you. That file and its password are how you log in.
+2. [Set up the node](/guide/setup) and save the keystore file it gives you. That file and its password are how you log in. No account, no payment.
 3. [Add a file](/guide/files) or [upload a website](/guide/homepage).
 4. Optionally, [create a database](/guide/databases) and [link it to a page](/guide/linked-pages).
 
@@ -59,5 +59,7 @@ Pintheon is in active development. This site says plainly which parts are live.
 | Agent tools in Metavinci | <span class="status soon">In progress</span> In the next Metavinci release |
 | Reaching your node from the internet through the tunnel | <span class="status soon">In progress</span> |
 | Your own domain name for a node | <span class="status soon">In progress</span> |
-| Paying by card | <span class="status soon">Not yet available</span> |
-| Paying for it yourself on the Stellar network | <span class="status soon">In progress</span> |
+| Setting up a node with no account and no payment | <span class="status live">Built</span> |
+| A free trial of the tunnel | <span class="status soon">In testing</span> |
+| Subscribing to the tunnel by card | <span class="status soon">Not yet available</span> |
+| Network features, paid from the node's own account | <span class="status soon">In progress</span> |

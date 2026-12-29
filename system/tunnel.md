@@ -23,19 +23,26 @@ Nothing listens on your home network.
 
 ## Your address
 
-A tunnelled node gets an address under `tunnel.hvym.link`, made from the node's own account address on the Stellar network. Metavinci proves to the tunnel server that it speaks for that node by signing in with the node's key.
+A tunnelled node gets an address under `tunnel.hvym.link`, made from an account address that Metavinci holds for the tunnel. Metavinci proves to the tunnel server that the address is its own by signing in with that account's key. If you have no such account, Metavinci makes one for you.
 
 If you own a domain name, your node can answer at it instead: see [Your own domain name](/guide/custom-domain).
 
 ## Turning it on
 
-1. Link your Heavymeta Collective account in Metavinci (**Wallet Management**).
-2. Start the node.
-3. **Tools → Pintheon → Tunnel → Connect Pintheon Tunnel**.
+1. Start the node.
+2. **Tools → Pintheon → Tunnel → Connect Pintheon Tunnel**.
 
 Metavinci shows the address in a notification, and you can copy it from the menu afterwards.
 
-The tunnel needs a Collective membership, and how many tunnels you can have depends on its level.
+## Who may use it
+
+The tunnel server lets a node in on any one of three grounds:
+
+- **A free trial**, which starts by itself the first time you connect. No checkout, no card.
+- **A yearly subscription**. After paying you receive a licence key, which you enter in the same Tunnel menu.
+- **Membership of the Heavymeta Collective**, for accounts that are members.
+
+The Tunnel menu shows which of these you are on and how much of a trial is left. See [Pricing](/pricing).
 
 ## What passes through, and what does not
 
