@@ -31,11 +31,14 @@ If a step fails, nothing is lost: fix the cause and press the button again. A no
 
 - **The node's account.** Each node has its own account on the Stellar network, and this screen shows its address and balances.
 - **Publishing a file on the network.** Recording a file's address on the network, so others can find it and verify it is yours.
-- **Pinning by others.** Offering payment for other nodes to keep a copy of a file online, so it stays reachable when your computer is off.
 - **Transactions.** What the node has sent, and anything still waiting.
 
 ::: warning In progress
 The contracts these features use are being revised and will be deployed again. Until then, treat this screen as a preview.
+:::
+
+::: info Planned for a later release
+Paying other nodes to keep a copy of a file online while your computer is off is not part of this release.
 :::
 
 ## Why it is tucked away

@@ -12,8 +12,9 @@ Running a node, serving a site and keeping databases need none of this. It is th
 |---|---|
 | A node account | Each node has its own account, which it controls |
 | Publishing a file | Recording a file's address on the network, as yours |
-| Pinning by others | Paying other nodes to keep a copy of a file online when yours is off |
 | The collective | Membership, which a node takes up when its owner turns network features on |
+
+Paying other nodes to keep a copy of a file online when yours is off is planned for a later release.
 
 ## Where to find it in the node
 
