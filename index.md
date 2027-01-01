@@ -61,5 +61,5 @@ Pintheon is newly released and in active development. **New** means it is runnin
 | Reaching your node from the internet, with a free trial | <span class="status live">New</span> |
 | Your own domain name for a node | <span class="status soon">Not yet available</span> |
 | Paying for the tunnel by card, $39 a year | <span class="status live">New</span> |
-| The tunnel as part of Collective membership | <span class="status soon">Not working yet</span> |
+| The tunnel as part of Collective membership | <span class="status live">New</span> |
 | Network features, paid from the node's own account | <span class="status soon">In testing</span> |

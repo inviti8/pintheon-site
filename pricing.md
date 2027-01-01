@@ -17,7 +17,7 @@ One thing is not on your computer: the **tunnel** that lets visitors on the inte
 Prices are in US dollars. You can start on the trial and decide later. If you never want a public address, you never pay.
 
 ::: warning New
-The trial and Node Access are running, but have not been tried from start to finish with the current release yet. **Membership does not open the tunnel yet**: for now a member gets the free trial like anyone else. If the tunnel is all you want today, choose Node Access.
+All three ways are running, but have not been tried from start to finish with the current release yet. Expect rough edges.
 :::
 
 ## Collective membership

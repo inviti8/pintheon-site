@@ -40,7 +40,7 @@ The tunnel server lets a node in on any one of three grounds:
 
 - **A free trial** of 14 days or 5 GB, whichever ends first. It starts by itself the first time you connect. No checkout, no card.
 - **Node Access**, a subscription of $39 a year. After paying you receive a licence key, which you enter in the same Tunnel menu.
-- **Membership of the Heavymeta Collective**, for accounts that are members. This does not work yet: for now a member gets the free trial like anyone else.
+- **Membership of the Heavymeta Collective**, for accounts that are members.
 
 The Tunnel menu shows which of these you are on and how much of a trial is left. See [Pricing](/pricing).
 
