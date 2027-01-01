@@ -30,8 +30,8 @@ features:
     details: Give an app or an AI agent a key limited to what it needs. Remove the key and its access ends. Agents work through Metavinci, on your machine only.
   - title: Nobody in the middle
     details: The node, its files and its databases are on your computer. There is no account on someone else's server holding your data.
-  - title: Open source
-    details: The node is open source. You can read what it does, and what it refuses to do.
+  - title: Source you can read
+    details: The node's source code is public. You can read what it does, and what it refuses to do.
 ---
 
 <figure>

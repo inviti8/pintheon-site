@@ -21,4 +21,4 @@ Continue with [Set up a node](/guide/setup).
 
 ## Running the node without Metavinci
 
-The node is open source at [github.com/inviti8/pintheon](https://github.com/inviti8/pintheon). Developers can run it from source; see [Configuration](/reference/configuration). A node others can reach needs a web server and TLS in front of it, which is what the container image Metavinci uses provides.
+The node's source is public at [github.com/inviti8/pintheon](https://github.com/inviti8/pintheon), under the [Business Source License](https://github.com/inviti8/pintheon/blob/master/LICENSE). Developers can run it from source; see [Configuration](/reference/configuration). A node others can reach needs a web server and TLS in front of it, which is what the container image Metavinci uses provides.

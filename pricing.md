@@ -2,7 +2,7 @@
 
 ## The node is free
 
-Installing Pintheon, setting up a node and using it on your own computer costs nothing and needs no account: files, your homepage, databases, keys for apps and agents, all of it. The software is open source.
+Installing Pintheon, setting up a node and using it on your own computer costs nothing and needs no account: files, your homepage, databases, keys for apps and agents, all of it. The source code is public, under the [Business Source License](https://github.com/inviti8/pintheon/blob/master/LICENSE), which covers personal non-commercial use and use by Collective members.
 
 ## What costs something
 

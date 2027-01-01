@@ -84,7 +84,7 @@ export default withMermaid(
       outline: { level: [2, 3] },
       search: { provider: 'local' },
       docFooter: { prev: true, next: true },
-      footer: { message: 'Pintheon is open source.', copyright: 'Heavymeta' },
+      footer: { message: 'Pintheon\'s source code is public.', copyright: 'Heavymeta' },
     },
   }),
 )
