@@ -58,8 +58,8 @@ Pintheon is newly released and in active development. **New** means it is runnin
 | Setting up a node with no account and no payment | <span class="status live">Available</span> |
 | Metavinci for Windows, macOS, Linux and Raspberry Pi | <span class="status live">Available</span> |
 | Tools for AI agents, in Metavinci | <span class="status live">Available</span> |
-| Reaching your node from the internet, with a free trial | <span class="status live">New</span> |
-| Your own domain name for a node | <span class="status soon">Not yet available</span> |
+| Reaching your node from the internet, as a Collective member | <span class="status live">Available</span> |
+| Your own domain name for a node | <span class="status live">Available</span> |
+| The free trial of the tunnel | <span class="status live">New</span> |
 | Paying for the tunnel by card, $39 a year | <span class="status live">New</span> |
-| The tunnel as part of Collective membership | <span class="status live">New</span> |
 | Network features, paid from the node's own account | <span class="status soon">In testing</span> |

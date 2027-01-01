@@ -17,7 +17,7 @@ One thing is not on your computer: the **tunnel** that lets visitors on the inte
 Prices are in US dollars. You can start on the trial and decide later. If you never want a public address, you never pay.
 
 ::: warning New
-All three ways are running, but have not been tried from start to finish with the current release yet. Expect rough edges.
+The tunnel works and has been tried with a Collective membership. The free trial and paying by card are running, but have not been tried from start to finish yet. With Metavinci 1.2.1 the first connection needs [an extra step](/system/tunnel#first-connection).
 :::
 
 ## Collective membership

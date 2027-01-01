@@ -2,8 +2,8 @@
 
 A tunnelled node gets an address under `tunnel.hvym.link` made from its account address, which is long and not something you would print on a card. If you own a domain name, you can make your node answer at it instead, for example `gallery.example.com`.
 
-::: warning Not yet available
-The menus for this are in Metavinci, but the tunnel server cannot issue certificates for custom domains yet, so these steps will not finish. This page describes how it will work.
+::: info What has been tried
+These steps have been tried from start to finish with a CNAME record on a name such as `gallery.example.com`, and with a bare domain that uses a plain A record and the TXT method. ALIAS and ANAME records have not been tried yet.
 :::
 
 ## What you need
@@ -37,7 +37,7 @@ The value can differ; use exactly what Metavinci shows. Most providers want only
 
 Back in Metavinci, press **Verify Domain**. The tunnel server looks up your record. If it is there, the name is verified.
 
-A new DNS record can take from a few minutes to a few hours to be visible everywhere. If verification says the record was not found, wait and press **Verify** again. By default a registered name must be verified within 72 hours, or it has to be registered again.
+A new DNS record can take from a few minutes to a few hours to be visible everywhere. If verification says the record was not found or does not match, and the record is right, wait half an hour and press **Verify** again: after a change, the old answer can linger that long. By default a registered name must be verified within 72 hours, or it has to be registered again.
 
 ### 4. Wait for the certificate
 
@@ -69,7 +69,7 @@ Your record sends visitors of your name to the tunnel server. The server keeps a
 
 ## Things that trip people up
 
-**A bare domain, such as `example.com`.** DNS does not allow a CNAME record on a bare domain. The simplest answer is a name with something in front, such as `www.example.com` or `shop.example.com`. A bare domain can still work in two ways, both verified the ordinary way, with **CNAME (Recommended)** selected:
+**A bare domain, such as `example.com`.** DNS does not allow a CNAME record on a bare domain. The simplest answer is a name with something in front, such as `www.example.com` or `shop.example.com`. A bare domain can still work in two ways, both verified the ordinary way, with **CNAME (Recommended)** selected, or with a [TXT record](#the-other-way-to-verify-a-txt-record):
 
 - Many providers offer a record for bare domains that behaves like a CNAME, called ALIAS, ANAME or "CNAME flattening". Point it at the value Metavinci shows. This is the better choice.
 - A plain A record with the tunnel server's address also verifies. It will stop working if that address ever changes, so use it only if your provider offers nothing else.

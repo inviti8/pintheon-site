@@ -1,9 +1,5 @@
 # The tunnel
 
-::: info New
-The tunnel server is running, but it has not been tried from start to finish with the current release yet. Expect rough edges.
-:::
-
 ## The problem it solves
 
 A computer at home usually cannot be reached from the internet. Home routers refuse incoming connections, and making an exception means changing router settings and exposing the computer directly.
@@ -25,7 +21,7 @@ Nothing listens on your home network.
 
 A tunnelled node gets an address under `tunnel.hvym.link`, made from an account address that Metavinci holds for the tunnel. Metavinci proves to the tunnel server that the address is its own by signing in with that account's key. If you have no such account, Metavinci makes one for you.
 
-If you own a domain name, your node will be able to answer at it instead, once that is switched on: see [Your own domain name](/guide/custom-domain).
+If you own a domain name, your node can answer at it instead: see [Your own domain name](/guide/custom-domain).
 
 ## Turning it on
 
@@ -33,6 +29,12 @@ If you own a domain name, your node will be able to answer at it instead, once t
 2. **Tools → Pintheon → Tunnel → Connect Pintheon Tunnel**.
 
 Metavinci shows the address in a notification, and you can copy it from the menu afterwards.
+
+::: warning First connection with Metavinci 1.2.1 {#first-connection}
+In version 1.2.1 the first connection fails with "Tunnel server address not configured". The next version, 1.2.2, fixes this.
+
+If you have linked a Collective account, you can get past it now: open **Warren → Settings → Configure...**, leave the address as it is, press **OK**, and connect again. You only need to do this once.
+:::
 
 ## Who may use it
 
