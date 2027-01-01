@@ -48,18 +48,17 @@ features:
 3. [Add a file](/guide/files) or [upload a website](/guide/homepage).
 4. Optionally, [create a database](/guide/databases) and [link it to a page](/guide/linked-pages).
 
-## What is and is not ready
+## What is ready
 
-Pintheon is in active development. This site says plainly which parts are live.
+Pintheon is newly released and in active development. **New** means it is running and you can use it, but few people have yet, so expect rough edges.
 
 | Part | State |
 |---|---|
-| The node: files, homepage, databases, keys, page links | <span class="status live">Built</span> |
-| Metavinci installers for Windows, macOS and Linux | <span class="status live">Available</span> |
-| Agent tools in Metavinci | <span class="status live">Available</span> |
-| Reaching your node from the internet through the tunnel | <span class="status soon">In progress</span> |
-| Your own domain name for a node | <span class="status soon">In progress</span> |
-| Setting up a node with no account and no payment | <span class="status live">Built</span> |
-| A free trial of the tunnel | <span class="status soon">In testing</span> |
-| Subscribing to the tunnel by card | <span class="status soon">Not yet available</span> |
-| Network features, paid from the node's own account | <span class="status soon">In progress</span> |
+| The node: files, homepage, databases, keys, page links | <span class="status live">Available</span> |
+| Setting up a node with no account and no payment | <span class="status live">Available</span> |
+| Metavinci for Windows, macOS, Linux and Raspberry Pi | <span class="status live">Available</span> |
+| Tools for AI agents, in Metavinci | <span class="status live">Available</span> |
+| Reaching your node from the internet, with a free trial | <span class="status live">New</span> |
+| Your own domain name for a node | <span class="status live">New</span> |
+| Paying for the tunnel by card | <span class="status soon">In testing</span> |
+| Network features, paid from the node's own account | <span class="status soon">In testing</span> |

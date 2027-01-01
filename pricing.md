@@ -1,7 +1,7 @@
 # Pricing
 
 ::: warning Not final
-Prices are not published yet, and the checkout is not open. This page describes how paying will work, so you know what to expect.
+Prices are not published yet, and paying by card is still being tested. This page describes how paying works, so you know what to expect.
 :::
 
 ## The node is free
@@ -14,9 +14,9 @@ One thing is not on your computer: the **tunnel** that lets visitors on the inte
 
 | | What you get | State |
 |---|---|---|
-| **Free trial** | The tunnel for a limited time and amount of traffic, with no checkout and no card | <span class="status soon">In testing</span> |
-| **Node access, yearly** | The tunnel for a year, paid by card through an ordinary checkout in Metavinci | <span class="status soon">Not yet available</span> |
-| **Collective membership** | Members of the Heavymeta Collective can use the tunnel as part of their membership | <span class="status soon">In testing</span> |
+| **Free trial** | The tunnel for a limited time and amount of traffic, with no checkout and no card | <span class="status live">New</span> |
+| **Node access, yearly** | The tunnel for a year, paid by card through an ordinary checkout in Metavinci | <span class="status soon">In testing</span> |
+| **Collective membership** | Members of the Heavymeta Collective can use the tunnel as part of their membership | <span class="status live">New</span> |
 
 You can start on the trial and decide later. If you never want a public address, you never pay.
 

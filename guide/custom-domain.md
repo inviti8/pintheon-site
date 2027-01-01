@@ -2,8 +2,8 @@
 
 A tunnelled node gets an address under `tunnel.hvym.link` made from its account address, which is long and not something you would print on a card. If you own a domain name, you can make your node answer at it instead, for example `gallery.example.com`.
 
-::: warning In testing
-Custom domains are built in Metavinci and in the tunnel server, and are in testing along with [the tunnel](/system/tunnel) itself.
+::: info New
+Custom domains work through [the tunnel](/system/tunnel), and few people have used them yet. Expect rough edges.
 :::
 
 ## What you need

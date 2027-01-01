@@ -1,7 +1,7 @@
 # The tunnel
 
-::: warning In testing
-The tunnel in this form has been tested end to end on one machine. The production tunnel server is still to be updated to it.
+::: info New
+The tunnel server is running, and few people have used it yet. Expect rough edges.
 :::
 
 ## The problem it solves
