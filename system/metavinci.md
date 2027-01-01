@@ -21,7 +21,7 @@ See [Install and start](/guide/install) for the steps.
 
 ## What it needs
 
-Docker, installed and running. Metavinci does not install Docker.
+Docker, installed and running. Metavinci helps you get it; see [Install and start](/guide/install).
 
 ## Why it is separate from the node
 

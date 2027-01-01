@@ -1,18 +1,39 @@
 <script setup lang="ts">
-// The download buttons. What is offered comes from data/downloads.json, which
-// lists the installers of the current Metavinci release. An installer without
-// an address is shown as not yet available: no button points nowhere.
-import release from '../../data/downloads.json'
+// The download buttons. The public hvym-apps repository publishes each
+// Metavinci release and describes the current one in a small file. A copy of
+// that file is built into the page (data/downloads.json); the page then asks
+// for the current one, so a new release shows up without rebuilding the site.
+import { onMounted, ref } from 'vue'
+import bundled from '../../data/downloads.json'
+
+const CURRENT = 'https://raw.githubusercontent.com/inviti8/hvym-apps/main/releases/metavinci.json'
+const PUBLIC = 'https://github.com/inviti8/hvym-apps/releases/'
+
+const release = ref(bundled)
+const size = (bytes: number) => Math.round(bytes / 1e6) + ' MB'
+const day = (iso: string) => new Date(iso + 'T00:00:00Z')
+  .toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' })
+
+onMounted(async () => {
+  try {
+    const answer = await fetch(CURRENT)
+    if (!answer.ok) return
+    const found = await answer.json()
+    const links = [found.checksums, ...found.files.map((f: { url: string }) => f.url)]
+    if (found.files.length && links.every((url) => String(url).startsWith(PUBLIC))) release.value = found
+  } catch {
+    // Offline or blocked: the built-in copy stands, and its links still work.
+  }
+})
 </script>
 
 <template>
   <div class="downloads">
-    <div v-for="item in release.installers" :key="item.file" class="card">
+    <div v-for="item in release.files" :key="item.name" class="card">
       <h3>{{ item.platform }}</h3>
-      <p>{{ item.note }}<br />{{ item.file }} · {{ item.size }}</p>
-      <a v-if="item.url" class="button" :href="item.url">Download</a>
-      <span v-else class="button off">Not yet available here</span>
+      <p>{{ item.note }}<br />{{ item.name }} · {{ size(item.size) }}</p>
+      <a class="button" :href="item.url">Download</a>
     </div>
   </div>
-  <p>Version {{ release.version }}, released {{ release.released }}.</p>
+  <p>Version {{ release.version }}, released {{ day(release.released) }}. <a :href="release.checksums">SHA-256 checksums</a></p>
 </template>

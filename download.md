@@ -4,13 +4,11 @@ You install one thing: **Metavinci**, a desktop app. Metavinci installs and runs
 
 <Downloads />
 
-::: warning Not yet downloadable from here
-Installers are built for every system above, but none is published at a public address yet, and the newest one predates much of what this site describes. The buttons are switched off until a matching release is public.
-:::
+The files are published at [github.com/inviti8/hvym-apps](https://github.com/inviti8/hvym-apps/releases). To check one you downloaded, compare its SHA-256 with the list: `Get-FileHash <file>` in PowerShell, `shasum -a 256 <file>` on macOS, `sha256sum <file>` on Linux.
 
 ## What you need
 
-- Docker, installed and running. See [Install and start](/guide/install).
+- Docker, installed and running. Metavinci helps you get it. See [Install and start](/guide/install).
 - A computer that can stay on while your site should be reachable. A node that is switched off serves nothing.
 - Disk space for what you plan to store. The node itself is small; your files are what take room.
 - An internet connection. You do not need a fixed address or any change to your router.

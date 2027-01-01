@@ -2,13 +2,15 @@
 
 You install **Metavinci**, and Metavinci installs and runs the node.
 
-::: warning Before a public release
-These steps describe Metavinci as it is being built. A release that matches this documentation is not yet published; see [Download](/download).
-:::
+Get the installer for your system from [Download](/download).
 
 ## What you need first
 
-**Docker.** The node runs inside a container, and Metavinci uses Docker to run it. Install [Docker Desktop](https://www.docker.com/products/docker-desktop/) on Windows or macOS, or Docker Engine on Linux, and start it. Metavinci does not install Docker for you; if it cannot find Docker, its Tools menu says so.
+**Docker.** The node runs inside a container, and Metavinci uses Docker to run it. If Docker is missing or not running, an entry in Metavinci's **Tools** menu says so and helps:
+
+- **Windows and macOS:** **Tools → Install Docker...** opens Docker's own download page. Install [Docker Desktop](https://www.docker.com/products/docker-desktop/) and start it. Metavinci notices by itself.
+- **Debian, Ubuntu and Raspberry Pi OS:** **Tools → Install Docker...** offers to install Docker from your system's own package source. It asks for your password and adds your user to the `docker` group, which lets programs you run control Docker without a password. That is as powerful as administrator access, so Metavinci asks you first. Log out and back in afterwards.
+- **Other Linux systems:** install [Docker Engine](https://docs.docker.com/engine/install/) yourself.
 
 ## Install Metavinci
 
@@ -17,13 +19,14 @@ These steps describe Metavinci as it is being built. A release that matches this
 | Windows 10 or later, 64-bit | `.msi` | Installs for your user only, with Desktop and Start Menu shortcuts |
 | macOS, Apple silicon | `_arm64.dmg` | |
 | macOS, Intel | `_amd64.dmg` | |
-| Debian and Ubuntu, 64-bit | `.deb` | Needs a system tray. On GNOME, add an AppIndicator extension |
+| Debian and Ubuntu, 64-bit | `_amd64.deb` | Needs a system tray. On GNOME, add an AppIndicator extension |
+| Raspberry Pi, 64-bit system | `_arm64.deb` | A 32-bit system is not supported |
 
 Metavinci has no main window. It lives in the **system tray** (the menu bar on macOS); everything is in its tray menu.
 
 ### Windows: if SmartScreen warns
 
-The Windows installer is signed with Heavymeta's own certificate, which Windows does not know. Each release includes the certificate and a small script, `install-win-metavinci-cert.ps1`, that adds it to your computer's trusted publishers. Run it in an administrator PowerShell if Windows warns about the installer.
+The Windows installer is signed with Heavymeta's own certificate, which Windows does not know, so it may warn you. Check the file's SHA-256 against the list on the [Download](/download) page; if it matches, choose **More info**, then **Run anyway**.
 
 ## Install the node
 

@@ -2,10 +2,6 @@
 
 An AI agent can work with your node: keep a sales sheet up to date, add files, set up a database for a page it is building.
 
-::: warning Not in a released installer yet
-Agent Access is built in Metavinci and will be in its next release.
-:::
-
 ## How it is wired
 
 Agents do not talk to the node directly. Metavinci offers them a set of tools over the Model Context Protocol (MCP), and Metavinci makes the requests to the node with a [key](/guide/apps-and-agents) you created.

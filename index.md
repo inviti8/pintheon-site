@@ -55,8 +55,8 @@ Pintheon is in active development. This site says plainly which parts are live.
 | Part | State |
 |---|---|
 | The node: files, homepage, databases, keys, page links | <span class="status live">Built</span> |
-| Metavinci installers for Windows, macOS and Linux | <span class="status soon">In progress</span> A public release is to come |
-| Agent tools in Metavinci | <span class="status soon">In progress</span> In the next Metavinci release |
+| Metavinci installers for Windows, macOS and Linux | <span class="status live">Available</span> |
+| Agent tools in Metavinci | <span class="status live">Available</span> |
 | Reaching your node from the internet through the tunnel | <span class="status soon">In progress</span> |
 | Your own domain name for a node | <span class="status soon">In progress</span> |
 | Setting up a node with no account and no payment | <span class="status live">Built</span> |
