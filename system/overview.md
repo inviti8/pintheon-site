@@ -65,4 +65,4 @@ You open the admin page on the node's own computer and log in with the keystore.
 | Metavinci | <span class="status live">Built</span>; the release with the current node is still to come |
 | The tunnel | <span class="status soon">In progress</span>: tested end to end on one machine, production server to be updated |
 | Agent tools | <span class="status live">Built</span>, in the next Metavinci release |
-| Contracts | <span class="status soon">Being revised</span> before they are deployed again |
+| Contracts | <span class="status live">Deployed</span> on the Stellar main network; a node joining through them is still being tested |

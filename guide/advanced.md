@@ -34,7 +34,7 @@ If a step fails, nothing is lost: fix the cause and press the button again. A no
 - **Transactions.** What the node has sent, and anything still waiting.
 
 ::: warning In progress
-The contracts these features use are being revised and will be deployed again. Until then, treat this screen as a preview.
+The contracts these features use are newly deployed, and turning the features on has not been tested from start to finish yet. Until it has, treat this screen as a preview.
 :::
 
 ::: info Planned for a later release
