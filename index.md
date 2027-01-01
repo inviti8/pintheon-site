@@ -50,7 +50,7 @@ features:
 
 ## What is ready
 
-Pintheon is newly released and in active development. **New** means it is running and you can use it, but few people have yet, so expect rough edges.
+Pintheon is newly released and in active development. **New** means it is running, but has not been tried from start to finish with this release yet, so expect rough edges.
 
 | Part | State |
 |---|---|
@@ -59,6 +59,6 @@ Pintheon is newly released and in active development. **New** means it is runnin
 | Metavinci for Windows, macOS, Linux and Raspberry Pi | <span class="status live">Available</span> |
 | Tools for AI agents, in Metavinci | <span class="status live">Available</span> |
 | Reaching your node from the internet, with a free trial | <span class="status live">New</span> |
-| Your own domain name for a node | <span class="status live">New</span> |
+| Your own domain name for a node | <span class="status soon">Not yet available</span> |
 | Paying for the tunnel by card | <span class="status soon">In testing</span> |
 | Network features, paid from the node's own account | <span class="status soon">In testing</span> |

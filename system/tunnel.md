@@ -1,7 +1,7 @@
 # The tunnel
 
 ::: info New
-The tunnel server is running, and few people have used it yet. Expect rough edges.
+The tunnel server is running, but it has not been tried from start to finish with the current release yet. Expect rough edges.
 :::
 
 ## The problem it solves
@@ -25,7 +25,7 @@ Nothing listens on your home network.
 
 A tunnelled node gets an address under `tunnel.hvym.link`, made from an account address that Metavinci holds for the tunnel. Metavinci proves to the tunnel server that the address is its own by signing in with that account's key. If you have no such account, Metavinci makes one for you.
 
-If you own a domain name, your node can answer at it instead: see [Your own domain name](/guide/custom-domain).
+If you own a domain name, your node will be able to answer at it instead, once that is switched on: see [Your own domain name](/guide/custom-domain).
 
 ## Turning it on
 

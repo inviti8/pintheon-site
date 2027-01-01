@@ -63,6 +63,6 @@ You open the admin page on the node's own computer and log in with the keystore.
 |---|---|
 | The node | <span class="status live">Available</span> |
 | Metavinci | <span class="status live">Available</span> |
-| The tunnel | <span class="status live">New</span>: running, and few people have used it yet |
+| The tunnel | <span class="status live">New</span>: running, but not yet tried from start to finish with the current release |
 | Agent tools | <span class="status live">Available</span> in Metavinci |
 | Contracts | <span class="status live">Deployed</span> on the Stellar main network; a node joining through them is still being tested |
