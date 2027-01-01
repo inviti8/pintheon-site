@@ -1,9 +1,5 @@
 # Pricing
 
-::: warning Not final
-Prices are not published yet, and paying by card is still being tested. This page describes how paying works, so you know what to expect.
-:::
-
 ## The node is free
 
 Installing Pintheon, setting up a node and using it on your own computer costs nothing and needs no account: files, your homepage, databases, keys for apps and agents, all of it. The software is open source.
@@ -12,13 +8,30 @@ Installing Pintheon, setting up a node and using it on your own computer costs n
 
 One thing is not on your computer: the **tunnel** that lets visitors on the internet reach your node. Someone has to run that server.
 
-| | What you get | State |
-|---|---|---|
-| **Free trial** | The tunnel for a limited time and amount of traffic, with no checkout and no card | <span class="status live">New</span> |
-| **Node access, yearly** | The tunnel for a year, paid by card through an ordinary checkout in Metavinci | <span class="status soon">In testing</span> |
-| **Collective membership** | Members of the Heavymeta Collective can use the tunnel as part of their membership | <span class="status soon">Not working yet</span> Members get the free trial for now |
+| | Price | Nodes online at once | How you get it |
+|---|---|---|---|
+| **Free trial** | Free: 14 days or 5 GB of traffic, whichever ends first | 1 | Starts by itself the first time you connect. No card |
+| **Node Access** | **$39 a year** | 1 | By card, from Metavinci's Tunnel menu. You receive a licence key and enter it in the same menu |
+| **Collective membership** | From **$22.49 to join, then $37.49 a year** | 1 or more | On [heavymeta.art](https://heavymeta.art/join) |
 
-You can start on the trial and decide later. If you never want a public address, you never pay.
+Prices are in US dollars. You can start on the trial and decide later. If you never want a public address, you never pay.
+
+::: warning New
+The trial and Node Access are running, but have not been tried from start to finish with the current release yet. **Membership does not open the tunnel yet**: for now a member gets the free trial like anyone else. If the tunnel is all you want today, choose Node Access.
+:::
+
+## Collective membership
+
+The Heavymeta Collective is a cooperative of artists and makers. Membership covers more than the tunnel, such as cards for your profile and commissions without a fee, so choose it if you want those too.
+
+| Tier | To join, once | Each year | Nodes online at once |
+|---|---|---|---|
+| Spark | $22.49 | $37.49 | 1 |
+| Forge | $44.99 | $74.99 | 3 |
+| Founding Forge, limited to 100 | $59.99 | $37.49 | 10 |
+| Anvil | $112.49 | $187.49 | No limit |
+
+[heavymeta.art](https://heavymeta.art/join) has the current prices and everything each tier includes. If a price there differs from this page, that one counts.
 
 ## Without a payment company
 

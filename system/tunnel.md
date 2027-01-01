@@ -38,8 +38,8 @@ Metavinci shows the address in a notification, and you can copy it from the menu
 
 The tunnel server lets a node in on any one of three grounds:
 
-- **A free trial**, which starts by itself the first time you connect. No checkout, no card.
-- **A yearly subscription**. After paying you receive a licence key, which you enter in the same Tunnel menu.
+- **A free trial** of 14 days or 5 GB, whichever ends first. It starts by itself the first time you connect. No checkout, no card.
+- **Node Access**, a subscription of $39 a year. After paying you receive a licence key, which you enter in the same Tunnel menu.
 - **Membership of the Heavymeta Collective**, for accounts that are members. This does not work yet: for now a member gets the free trial like anyone else.
 
 The Tunnel menu shows which of these you are on and how much of a trial is left. See [Pricing](/pricing).
