@@ -16,7 +16,7 @@ One thing is not on your computer: the **tunnel** that lets visitors on the inte
 |---|---|---|
 | **Free trial** | The tunnel for a limited time and amount of traffic, with no checkout and no card | <span class="status live">New</span> |
 | **Node access, yearly** | The tunnel for a year, paid by card through an ordinary checkout in Metavinci | <span class="status soon">In testing</span> |
-| **Collective membership** | Members of the Heavymeta Collective can use the tunnel as part of their membership | <span class="status live">New</span> |
+| **Collective membership** | Members of the Heavymeta Collective can use the tunnel as part of their membership | <span class="status soon">Not working yet</span> Members get the free trial for now |
 
 You can start on the trial and decide later. If you never want a public address, you never pay.
 
