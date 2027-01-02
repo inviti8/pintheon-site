@@ -11,13 +11,13 @@ One thing is not on your computer: the **tunnel** that lets visitors on the inte
 | | Price | Nodes online at once | How you get it |
 |---|---|---|---|
 | **Free trial** | Free: 14 days or 5 GB of traffic, whichever ends first | 1 | Starts by itself the first time you connect. No card |
-| **Node Access** | **$39 a year** | 1 | By card, from Metavinci's Tunnel menu. You receive a licence key and enter it in the same menu |
+| **Node Access** | **$39 a year** | 1 | By card: **Subscribe…** on Metavinci's Account page. You receive a licence key and enter it on the same page |
 | **Collective membership** | From **$22.49 to join, then $37.49 a year** | 1 or more | On [heavymeta.art](https://heavymeta.art/join) |
 
 Prices are in US dollars. You can start on the trial and decide later. If you never want a public address, you never pay.
 
 ::: warning New
-The tunnel works and has been tried with a Collective membership. The free trial and paying by card are running, but have not been tried from start to finish yet. With Metavinci 1.2.1 the first connection needs [an extra step](/system/tunnel#first-connection).
+The tunnel works and has been tried with a Collective membership. The free trial and paying by card are running, but have not been tried from start to finish yet.
 :::
 
 ## Collective membership

@@ -1,17 +1,19 @@
 # Metavinci
 
-Metavinci is the desktop app you install. It has no main window: it is a tray icon with a menu.
+Metavinci is the desktop app you install. It is an icon in the system tray (the menu bar on macOS) with a short menu, and a window for everything else: **Open Metavinci…** in that menu.
 
 ## Its jobs
 
-| Job | Where in the menu |
+| Job | Where in the window |
 |---|---|
-| Install the node | Tools → Installations → Install Pintheon |
-| Start, stop and update it | Tools → Pintheon |
-| Open the admin page or the homepage | Tools → Pintheon → Interface |
-| Connect the node to the tunnel | Tools → Pintheon → Tunnel |
-| Let AI agents on this computer use the node | Agent Access (MCP) |
-| Link a Heavymeta Collective account, if you have one | Wallet Management |
+| Install the node, and set it up step by step | Home |
+| Start, stop and update it | Home |
+| Open the admin page or your site | Home, and the tray menu |
+| Connect the node to the tunnel | Home, and the tray menu |
+| The node's public address, and your own domain | Address |
+| Free trial, licence key, Collective membership | Account |
+| Let AI agents on this computer use the node | Agents |
+| What starts by itself, where the files are | Settings |
 
 ## How it runs the node
 
@@ -29,4 +31,4 @@ The node is a server; Metavinci is what looks after it on a desktop. Keeping the
 
 ## Paying
 
-Installing and starting a node needs no payment and no account. The only thing that is paid for is the tunnel after its free trial, from Metavinci's Tunnel menu; see [Pricing](/pricing).
+Installing and starting a node needs no payment and no account. The only thing that is paid for is the tunnel after its free trial, from Metavinci's Account page; see [Pricing](/pricing).

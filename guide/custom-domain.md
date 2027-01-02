@@ -3,7 +3,7 @@
 A tunnelled node gets an address under `tunnel.hvym.link` made from its account address, which is long and not something you would print on a card. If you own a domain name, you can make your node answer at it instead, for example `gallery.example.com`.
 
 ::: info What has been tried
-These steps have been tried from start to finish with a CNAME record on a name such as `gallery.example.com`, and with a bare domain that uses a plain A record and the TXT method. ALIAS and ANAME records have not been tried yet.
+These steps have been tried from start to finish with a name such as `gallery.example.com`, and with a bare domain such as `example.com`. A domain behind a proxy, such as Cloudflare's, has not been tried yet.
 :::
 
 ## What you need
@@ -11,39 +11,44 @@ These steps have been tried from start to finish with a CNAME record on a name s
 - A domain name you own, and the login for wherever its DNS records are managed (usually the company you bought it from).
 - A node that is [connected to the tunnel](/system/tunnel).
 
-You keep your domain and its DNS. Pintheon never manages them for you; you add one record that points a name at the tunnel.
+You keep your domain and its DNS. Pintheon never manages them for you; you add one or two records that point the name at the tunnel.
 
 ## The steps
 
-### 1. Register the name in Metavinci
+### 1. Add the name in Metavinci
 
-In Metavinci's tray menu: **Warren → Custom Domains → Add Domain...**
+In Metavinci's window, on the **Address** page, type the name under **Your own domain**, such as `gallery.example.com`, and press **Add domain**.
 
-Type the name you want, such as `gallery.example.com`, leave **Verification** on **CNAME (Recommended)**, and press **Register Domain**.
+Metavinci lists the DNS records to create, each with a button to copy it.
 
-Metavinci shows the DNS record to create.
+### 2. Create the records where you manage your DNS
 
-### 2. Add the record at your DNS provider
+Use exactly what Metavinci shows. What it is depends on the name:
 
-Log in to your DNS provider and add the record Metavinci showed. It will look like this, for example:
+| Your name | Type | Host | Value |
+|---|---|---|---|
+| With something in front, such as `gallery.example.com` | CNAME | `gallery` | Your node's own address, ending in `.tunnel.hvym.link` |
+| Bare, such as `example.com` | A | `@` | The tunnel server's number |
+| | and TXT | `_hvym-verify` | The `hvym-verify=...` text |
 
-| Type | Host (name) | Value (target) |
-|---|---|---|
-| CNAME | `gallery` | `tunnel.hvym.link` |
+Leave the domain's other records as they are. Only an A or CNAME record that has the same host already has to be replaced. Some providers want the host field empty instead of `@`.
 
-The value can differ; use exactly what Metavinci shows. Most providers want only the first part of the name (`gallery`) in the Host box, and add your domain themselves.
+### 3. Wait until it is ready
 
-### 3. Verify
+There is nothing to press. While the Address page is open, Metavinci looks every 30 seconds, and **Check now** looks at once. The name goes through these states:
 
-Back in Metavinci, press **Verify Domain**. The tunnel server looks up your record. If it is there, the name is verified.
+| Shown | Meaning |
+|---|---|
+| Waiting for DNS | The records cannot be seen yet. New ones take from a few minutes to a few hours |
+| Getting a certificate | The records are right, and the tunnel server is getting a security certificate. Usually a minute or two |
+| Ready until a date | Your site opens at the name over HTTPS. The certificate is renewed by itself |
+| Failed | With the reason. Put it right, then try again on the same page |
 
-A new DNS record can take from a few minutes to a few hours to be visible everywhere. If verification says the record was not found or does not match, and the record is right, wait half an hour and press **Verify** again: after a change, the old answer can linger that long. By default a registered name must be verified within 72 hours, or it has to be registered again.
+By default the records must be found within 72 hours, or the name has to be added again.
 
-### 4. Wait for the certificate
+### 4. Keep the records
 
-Once the name is verified, Metavinci says "Domain verified! SSL is being provisioned." The tunnel server then gets a security certificate for the name by itself, so your site opens over HTTPS. There is nothing for you to do, and it usually takes a minute or two.
-
-Until the certificate exists, opening the name gives a security error in the browser. **Manage Domains...** has an SSL column that shows when it is ready. If it is still not ready after an hour, something went wrong on the server that Metavinci cannot show you: remove the name and register it again, or ask for help.
+Keep all of them for as long as you use the name.
 
 ### 5. Tell your node its name
 
@@ -55,7 +60,7 @@ Your site is now at `https://gallery.example.com`.
 
 ```mermaid
 flowchart LR
-  v([Visitor]) -->|gallery.example.com| dns[(Your DNS: CNAME)]
+  v([Visitor]) -->|gallery.example.com| dns[(Your DNS)]
   dns -->|points at| t[Tunnel server]
   t -->|knows whose name it is| m[Metavinci]
   m --> n[Your node]
@@ -65,30 +70,21 @@ Your record sends visitors of your name to the tunnel server. The server keeps a
 
 ## Managing names
 
-**Warren → Custom Domains → Manage Domains...** lists every name with its status, whether its certificate is ready and when it was verified, and lets you verify a pending one or remove one. Removing a name also retires its certificate. By default a node can have up to five names.
+The **Address** page lists every name with its state. **Remove…** takes a name off your node, together with its certificate. Delete its DNS records afterwards, so that they do not point at a server that no longer knows the name. By default a node can have up to five names.
 
 ## Things that trip people up
 
-**A bare domain, such as `example.com`.** DNS does not allow a CNAME record on a bare domain. The simplest answer is a name with something in front, such as `www.example.com` or `shop.example.com`. A bare domain can still work in two ways, both verified the ordinary way, with **CNAME (Recommended)** selected, or with a [TXT record](#the-other-way-to-verify-a-txt-record):
+**The name does not open, although it is ready.** The tunnel has to be connected. The Address page says so when it is not.
 
-- Many providers offer a record for bare domains that behaves like a CNAME, called ALIAS, ANAME or "CNAME flattening". Point it at the value Metavinci shows. This is the better choice.
-- A plain A record with the tunnel server's address also verifies. It will stop working if that address ever changes, so use it only if your provider offers nothing else.
+**A bare domain and `www`.** They are two names. Add both if both should work.
 
-**Cloudflare and similar proxies.** If your DNS provider offers to proxy the record (Cloudflare's orange cloud), turn that off for this record so it is "DNS only". With proxying on, the record no longer looks like a CNAME from outside, and verification and the certificate both fail.
+**A bare domain stops working one day.** Its A record holds the tunnel server's number, which could change. Metavinci's Address page always shows the current one.
 
-**A name already in use.** A name can belong to one node. If it is registered to another node, remove it there first.
+**Cloudflare and similar proxies.** Switch the proxy off for this record, so that it is "DNS only". If you want to keep it on, tick **Prove ownership with a TXT record** before you add the name, because the CNAME cannot be seen from outside then.
 
-**Names under `tunnel.hvym.link`.** Those are assigned automatically and cannot be registered.
+**The name was registered before.** A name can belong to one node. If it is on another node, remove it there first.
 
-## The other way to verify: a TXT record
-
-Choose **TXT Record** in the Add Domain dialog when you cannot create a plain CNAME for the name. Metavinci shows a second record to add, which proves the domain is yours:
-
-| Type | Host (name) | Value |
-|---|---|---|
-| TXT | `_hvym-verify.gallery` | The `hvym-verify=...` text Metavinci shows |
-
-That record only proves ownership. The name itself must still point at the tunnel server, by whatever record your provider offers for that.
+**Names under `tunnel.hvym.link`.** Those are assigned automatically and cannot be added.
 
 ## If the computer is off
 

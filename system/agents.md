@@ -17,11 +17,11 @@ flowchart LR
 It is off until you turn it on.
 
 1. In the node's admin page, on the **Apps** screen, make a key with what the agent should be allowed to do.
-2. In Metavinci's tray menu: **Agent Access (MCP) → Set Pintheon Key**, and paste it.
-3. **Agent Access (MCP) → Turn On**, and confirm.
-4. **Copy Connection Details**, and paste them into your agent app.
+2. In Metavinci's window, on the **Agents** page: **Set key…**, and paste it. The page then shows what the key allows.
+3. **Turn on…**, and confirm.
+4. **Copy connection details**, and paste them into your agent app.
 
-The connection details hold an address on this computer and an access token. The token is only ever copied to your clipboard, never shown on screen. **Replace Access Token** makes a new one and ends the old.
+The connection details hold an address on this computer and an access token. The token is only ever copied to your clipboard, never shown on screen. **Replace token…** makes a new one and ends the old.
 
 It works with any agent app that supports MCP over HTTP with a header. The copied text includes a ready-made line for Claude Code and a block for other apps.
 
@@ -30,7 +30,7 @@ It works with any agent app that supports MCP over HTTP with a header. The copie
 - **Only on your computer.** The tools listen on this machine alone and refuse requests that come from a web page or another machine.
 - **Only what the key allows.** An agent can do exactly what the key you pasted permits.
 - **A check before removing structure.** Deleting a sheet or a column asks you first, in a Metavinci dialog, and the answer defaults to No.
-- **Two switches to stop it.** Turn Agent Access off in Metavinci, or remove the key on the Apps screen.
+- **Two switches to stop it.** Turn agent access off on Metavinci's Agents page, or remove the key on the Apps screen.
 
 ## The tools
 

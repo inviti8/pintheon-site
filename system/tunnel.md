@@ -26,25 +26,19 @@ If you own a domain name, your node can answer at it instead: see [Your own doma
 ## Turning it on
 
 1. Start the node.
-2. **Tools → Pintheon → Tunnel → Connect Pintheon Tunnel**.
+2. Press **Connect** beside **Tunnel** on Metavinci's Home page, or choose **Connect tunnel** in the tray menu. While you are still setting up, it is the step **Go online**.
 
-Metavinci shows the address in a notification, and you can copy it from the menu afterwards.
-
-::: warning First connection with Metavinci 1.2.1 {#first-connection}
-In version 1.2.1 the first connection fails with "Tunnel server address not configured". The next version, 1.2.2, fixes this.
-
-If you have linked a Collective account, you can get past it now: open **Warren → Settings → Configure...**, leave the address as it is, press **OK**, and connect again. You only need to do this once.
-:::
+Your address is then on the **Address** page, with a button to copy it. To connect by itself from then on, tick **Connect the tunnel when Metavinci starts and the node is running** on the Settings page.
 
 ## Who may use it
 
 The tunnel server lets a node in on any one of three grounds:
 
 - **A free trial** of 14 days or 5 GB, whichever ends first. It starts by itself the first time you connect. No checkout, no card.
-- **Node Access**, a subscription of $39 a year. After paying you receive a licence key, which you enter in the same Tunnel menu.
-- **Membership of the Heavymeta Collective**, for accounts that are members.
+- **Node Access**, a subscription of $39 a year. **Subscribe…** on the **Account** page opens the payment page. After paying you receive a licence key; enter it with **Enter licence key…**.
+- **Membership of the Heavymeta Collective**, for accounts that are members. **Link membership…** on the Account page connects yours.
 
-The Tunnel menu shows which of these you are on and how much of a trial is left. See [Pricing](/pricing).
+The Account page shows which of these you are on and how much of a trial is left. See [Pricing](/pricing).
 
 ## What passes through, and what does not
 
